@@ -1,92 +1,428 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Lotus Hospitals - Home</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#f4fbfa}
-header{background:linear-gradient(120deg,#007f78,#563c91);color:white;text-align:center;padding:22px}
-.logo{font-size:45px;color:#ffb6d9}
-header h1{letter-spacing:3px}
-header p{margin-top:8px}
-nav{background:#183c43;padding:18px;text-align:center}
-nav a{color:white;text-decoration:none;margin:15px;font-weight:bold}
-nav a:hover{color:#ff9ecb}
-.home{background:linear-gradient(120deg,#d9f5ef,#fce4ef);text-align:center;padding:90px 20px}
-.home h2{font-size:42px;color:#007f78;margin-bottom:20px}
-.home p{font-size:18px;line-height:1.8;color:#444}
-button{background:linear-gradient(90deg,#008f83,#7750a7);color:white;border:0;padding:14px 28px;border-radius:25px;cursor:pointer;margin-top:22px}
-button:hover{transform:scale(1.05)}
-section{padding:50px 20px;text-align:center}
-h2{color:#007f78;margin-bottom:25px}
-.container{display:flex;justify-content:center;flex-wrap:wrap;gap:25px}
-.card{background:white;width:240px;padding:30px 20px;border-radius:15px;box-shadow:0 5px 18px #ddd;transition:.3s}
-.card:hover{transform:translateY(-8px)}
-.card .icon{font-size:45px;margin-bottom:15px}
-.card h3{color:#00877e;margin-bottom:12px}
-.card p{color:#666;line-height:1.6}
-.about{background:#e1f6f1}
-.about p{max-width:750px;margin:auto;line-height:1.8;color:#444}
-footer{background:#183c43;color:white;text-align:center;padding:25px;line-height:2}
-@media(max-width:600px){
-nav a{display:inline-block;margin:8px}
-.home h2{font-size:30px}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4fbfa;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg,#007f78,#563c91);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.logo {
+    font-size: 45px;
+    color: #ffb6d9;
+}
+
+header h1 {
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #183c43;
+    padding: 18px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 11px 12px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #008f83;
+    color: #ffb6d9;
+    transform: translateY(-2px);
+}
+
+/* HOME SECTION */
+
+.home {
+    background: linear-gradient(120deg,#d9f5ef,#fce4ef);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h2 {
+    font-size: 42px;
+    color: #007f78;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* BUTTON */
+
+button {
+    background: linear-gradient(90deg,#008f83,#7750a7);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 22px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* SECTION */
+
+section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #007f78;
+    margin-bottom: 25px;
+}
+
+/* SERVICE CARDS */
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    width: 240px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #ccc;
+}
+
+.card .icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #00877e;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* ABOUT */
+
+.about {
+    background: #e1f6f1;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* APPOINTMENT BANNER */
+
+.appointment-section {
+    background: linear-gradient(120deg,#d9f5ef,#fce4ef);
+}
+
+.appointment-section p {
+    color: #444;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #183c43;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px) {
+
+    nav {
+        padding: 12px 5px;
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .home {
+        padding: 65px 15px;
+    }
+
+    .home h2 {
+        font-size: 30px;
+    }
+
+    .home p {
+        font-size: 16px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+}
+
 </style>
 </head>
+
 <body>
 
+<!-- HEADER -->
+
 <header>
+
 <div class="logo">❀</div>
+
 <h1>LOTUS HOSPITALS</h1>
+
 <p>Your Health Is Our Priority</p>
+
 </header>
 
+
+<!-- NAVIGATION MENU -->
+
 <nav>
+
 <a href="index.html">Home</a>
+
 <a href="about.html">About</a>
+
 <a href="doctors.html">Doctors</a>
+
 <a href="services.html">Services</a>
+
+<a href="appointment.html">Appointment</a>
+
+<a href="login.html">Login</a>
+
+<a href="register.html">Register</a>
+
+<a href="feedback.html">Feedback</a>
+
 <a href="contact.html">Contact</a>
+
+<a href="admin.html">Admin</a>
+
 </nav>
 
+
+<!-- HOME SECTION -->
+
 <section class="home">
+
 <h2>Welcome to Lotus Hospitals</h2>
-<p>Caring for Life, Healing with Love.<br>
-We provide quality healthcare services for you and your family.</p>
-<button onclick="bookAppointment()">Book Appointment</button>
+
+<p>
+Caring for Life, Healing with Love.<br>
+
+We provide quality healthcare services
+for you and your family.
+</p>
+
+<button onclick="bookAppointment()">
+Book Appointment
+</button>
+
 </section>
+
+
+<!-- MEDICAL SERVICES -->
 
 <section>
+
 <h2>Our Medical Services</h2>
+
 <div class="container">
-<div class="card"><div class="icon">🩺</div><h3>General Medicine</h3><p>Complete healthcare for everyday medical needs.</p></div>
-<div class="card"><div class="icon">❤️</div><h3>Cardiology</h3><p>Expert care for your heart and health.</p></div>
-<div class="card"><div class="icon">🧠</div><h3>Neurology</h3><p>Advanced brain and nerve treatment.</p></div>
-<div class="card"><div class="icon">🚑</div><h3>Emergency Care</h3><p>Emergency medical support 24/7.</p></div>
+
+<div class="card">
+
+<div class="icon">🩺</div>
+
+<h3>General Medicine</h3>
+
+<p>
+Complete healthcare for everyday medical needs.
+</p>
+
 </div>
+
+
+<div class="card">
+
+<div class="icon">❤️</div>
+
+<h3>Cardiology</h3>
+
+<p>
+Expert care for your heart and health.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🧠</div>
+
+<h3>Neurology</h3>
+
+<p>
+Advanced brain and nerve treatment.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🚑</div>
+
+<h3>Emergency Care</h3>
+
+<p>
+Emergency medical support 24/7.
+</p>
+
+</div>
+
+</div>
+
 </section>
+
+
+<!-- ABOUT SECTION -->
 
 <section class="about">
+
 <h2>About Lotus Hospitals</h2>
-<p>Lotus Hospitals is dedicated to providing compassionate and quality healthcare. Our mission is to make healthcare accessible and comfortable for every patient. Your health and happiness are our priority.</p>
+
+<p>
+Lotus Hospitals is dedicated to providing
+compassionate and quality healthcare.
+
+Our mission is to make healthcare accessible
+and comfortable for every patient.
+
+Your health and happiness are our priority.
+</p>
+
 </section>
 
+
+<!-- APPOINTMENT SECTION -->
+
+<section class="appointment-section">
+
+<h2>Book Your Appointment</h2>
+
+<p>
+Your health deserves the best care.
+Book your appointment with Lotus Hospitals.
+</p>
+
+<button onclick="bookAppointment()">
+Book Now
+</button>
+
+</section>
+
+
+<!-- FOOTER -->
+
 <footer>
-<h2> LOTUS HOSPITALS</h2>
+
+<h2>LOTUS HOSPITALS</h2>
+
 <p>Your Health Is Our Priority</p>
+
 <p>Chennai, Tamil Nadu</p>
+
 <p>© 2026 Lotus Hospitals. All Rights Reserved.</p>
+
 </footer>
 
+
+<!-- JAVASCRIPT -->
+
 <script>
-function bookAppointment(){
-alert("Welcome to Lotus Hospitals!\nPlease contact our hospital to book your appointment.");
-window.location.href="contact.html";
+
+function bookAppointment() {
+
+    window.location.href = "appointment.html";
+
 }
+
 </script>
+<script src="navigation.js"></script>
 </body>
 </html>
-
+</body>
+</html>
