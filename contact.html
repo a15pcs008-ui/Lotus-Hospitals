@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Lotus Hospitals</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial;background:#f4fbfa}
+header{background:linear-gradient(120deg,#007f78,#563c91);color:white;text-align:center;padding:22px}
+.logo{font-size:45px;color:#ffb6d9}
+nav{background:#183c43;padding:18px;text-align:center}
+nav a{color:white;text-decoration:none;margin:15px;font-weight:bold}
+nav a:hover{color:#ff9ecb}
+.banner{background:linear-gradient(120deg,#d9f5ef,#fce4ef);text-align:center;padding:65px 20px}
+.banner h2{font-size:40px;color:#007f78}
+.banner p{margin-top:15px}
+section{padding:45px 20px;text-align:center}
+h2{color:#007f78;margin-bottom:25px}
+.container{display:flex;justify-content:center;flex-wrap:wrap;gap:25px}
+.info{background:white;width:240px;padding:25px;border-radius:15px;box-shadow:0 5px 18px #ddd}
+.info .icon{font-size:40px;margin-bottom:15px}
+.info h3{color:#007f78;margin-bottom:12px}
+.info p{color:#555;line-height:1.6}
+.form-section{background:linear-gradient(120deg,#e1f6f1,#fce4ef)}
+form{background:white;max-width:600px;margin:auto;padding:30px;border-radius:15px;box-shadow:0 5px 20px #ddd;text-align:left}
+label{display:block;margin:12px 0 8px;font-weight:bold}
+input,textarea,select{width:100%;padding:13px;margin-bottom:12px;border:1px solid #ccc;border-radius:8px;font-size:15px}
+button{background:linear-gradient(90deg,#008f83,#7750a7);color:white;padding:14px;width:100%;border:0;border-radius:25px;cursor:pointer;margin-top:15px}
+.map{max-width:900px;margin:auto;border-radius:15px;overflow:hidden}
+iframe{width:100%;height:350px;border:0}
+footer{background:#183c43;color:white;text-align:center;padding:25px;line-height:2}
+@media(max-width:600px){nav a{display:inline-block;margin:8px}.banner h2{font-size:30px}form{padding:20px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">❀</div>
+<h1>LOTUS HOSPITALS</h1>
+<p>Your Health Is Our Priority</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="doctors.html">Doctors</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="banner">
+<h2>Contact Us</h2>
+<p>We Are Always Here To Help You</p>
+</div>
+<section class="container">
+<div class="info"><div class="icon">📞</div><h3>Phone Number</h3><p>+91 98765 43210</p></div>
+<div class="info"><div class="icon">📧</div><h3>Email Address</h3><p>info@lotushospitals.example</p></div>
+<div class="info"><div class="icon">📍</div><h3>Hospital Address</h3><p>Chennai, Tamil Nadu, India</p></div>
+<div class="info"><div class="icon">⏰</div><h3>Working Hours</h3><p>OPD: 9 AM - 6 PM</p><p>Emergency: 24/7</p></div>
+</section>
+<section class="form-section">
+<h2>Send Us a Message</h2>
+<form id="contactForm">
+<label>Full Name</label>
+<input type="text" id="name" placeholder="Enter your name" required>
+<label>Email Address</label>
+<input type="email" id="email" placeholder="Enter your email" required>
+<label>Phone Number</label>
+<input type="tel" id="phone" placeholder="Enter 10 digit phone number" pattern="[0-9]{10}" required>
+<label>Subject</label>
+<select id="subject" required>
+<option value="">Select Subject</option>
+<option>General Enquiry</option>
+<option>Appointment Enquiry</option>
+<option>Medical Services</option>
+<option>Other</option>
+</select>
+<label>Your Message</label>
+<textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+<button type="submit">Submit Message</button>
+</form>
+</section>
+<section>
+<h2>Find Our Hospital</h2>
+<div class="map">
+<iframe src="https://www.google.com/maps?q=Chennai,Tamil%20Nadu,India&output=embed" loading="lazy"></iframe>
+</div>
+</section>
+<footer>
+<h2>🌸 LOTUS HOSPITALS</h2>
+<p>Your Health Is Our Priority</p>
+<p>Chennai, Tamil Nadu</p>
+<p>© 2026 Lotus Hospitals. All Rights Reserved.</p>
+</footer>
+<script>
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+let name=document.getElementById("name").value;
+alert("Thank You "+name+"!\nYour message has been received in this demo.");
+this.reset();
+});
+</script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - Lotus Hospitals</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial;background:#f4fbfa}
+header{background:linear-gradient(120deg,#007f78,#563c91);color:white;text-align:center;padding:22px}
+.logo{font-size:45px;color:#ffb6d9}
+nav{background:#183c43;padding:18px;text-align:center}
+nav a{color:white;text-decoration:none;margin:15px;font-weight:bold}
+nav a:hover{color:#ff9ecb}
+.banner{background:linear-gradient(120deg,#d9f5ef,#fce4ef);text-align:center;padding:65px 20px}
+.banner h2{font-size:40px;color:#007f78}
+.banner p{margin-top:15px}
+section{padding:50px 20px;text-align:center}
+h2{color:#007f78;margin-bottom:30px}
+.container{display:flex;justify-content:center;flex-wrap:wrap;gap:25px}
+.card{background:white;width:260px;padding:30px 20px;border-radius:15px;box-shadow:0 5px 18px #ddd;transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.icon{font-size:50px;margin-bottom:15px}
+.card h3{color:#00877e;margin-bottom:15px}
+.card p{color:#666;line-height:1.6}
+.special{background:linear-gradient(120deg,#e1f6f1,#fce4ef)}
+.special p{max-width:750px;margin:auto;line-height:1.8;color:#555}
+button{background:linear-gradient(90deg,#008f83,#7750a7);color:white;border:0;padding:13px 25px;border-radius:25px;cursor:pointer;margin-top:20px}
+footer{background:#183c43;color:white;text-align:center;padding:25px;line-height:2}
+@media(max-width:600px){nav a{display:inline-block;margin:8px}.banner h2{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">❀</div>
+<h1>LOTUS HOSPITALS</h1>
+<p>Your Health Is Our Priority</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="doctors.html">Doctors</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="banner">
+<h2>Our Medical Services</h2>
+<p>Advanced Healthcare for a Healthy Life</p>
+</div>
+<section>
+<h2>Our Healthcare Departments</h2>
+<div class="container">
+<div class="card"><div class="icon">🩺</div><h3>General Medicine</h3><p>Healthcare for common illnesses and medical consultations.</p></div>
+<div class="card"><div class="icon">❤️</div><h3>Cardiology</h3><p>Specialized care for heart health.</p></div>
+<div class="card"><div class="icon">🧠</div><h3>Neurology</h3><p>Diagnosis and treatment of brain and nerve conditions.</p></div>
+<div class="card"><div class="icon">🦴</div><h3>Orthopedics</h3><p>Healthcare for bones, joints and muscles.</p></div>
+<div class="card"><div class="icon">👶</div><h3>Pediatrics</h3><p>Healthcare services for infants and children.</p></div>
+<div class="card"><div class="icon">🚑</div><h3>Emergency Care</h3><p>Emergency medical assistance whenever required.</p></div>
+<div class="card"><div class="icon">🔬</div><h3>Laboratory</h3><p>Medical testing and diagnostic laboratory services.</p></div>
+<div class="card"><div class="icon">💊</div><h3>Pharmacy</h3><p>Prescription medication support for patients.</p></div>
+</div>
+</section>
+<section class="special">
+<h2>We Care For Your Health</h2>
+<p>At Lotus Hospitals, every patient deserves quality care, compassion and attention. Our healthcare services are designed to support you and your family.</p>
+<button onclick="contactHospital()">Contact Us</button>
+</section>
+<footer>
+<h2>🌸 LOTUS HOSPITALS</h2>
+<p>Your Health Is Our Priority</p>
+<p>Chennai, Tamil Nadu</p>
+<p>© 2026 Lotus Hospitals. All Rights Reserved.</p>
+</footer>
+<script>
+function contactHospital(){
+window.location.href="contact.html";
+}
+</script>
+</body>
+</html>
